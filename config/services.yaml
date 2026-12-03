@@ -1,0 +1,6 @@
+services:
+    Roderik\MagentoBundle\Controller\SyncController:
+        tags: ['controller.service_arguments']
+
+    Roderik\MagentoBundle\Repository\IncomingSyncRepository:
+        tags: ['doctrine.repository_service']

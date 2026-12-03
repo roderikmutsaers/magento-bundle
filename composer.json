@@ -1,0 +1,17 @@
+{
+    "name": "roderikmutsaers/magento-bundle",
+    "description": "Symfony bundle die Magento pushes ontvangt en klaarzet voor verwerking",
+    "type": "symfony-bundle",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.1",
+        "symfony/framework-bundle": "^6.4|^7.0",
+        "doctrine/orm": "^2.19|^3.0",
+        "league/oauth2-server-bundle": "^0.9|^1.0|^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Roderik\\MagentoBundle\\": "src/"
+        }
+    }
+}
